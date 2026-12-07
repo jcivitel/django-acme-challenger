@@ -14,7 +14,7 @@ click-repl==0.4.1
 colorama==0.4.6
 ConfigArgParse==1.10.2
 configobj==5.0.9
-cryptography==50.0.2
+cryptography==51.0.1
 distro==1.9.0
 Django==6.1.4
 idna==3.20
