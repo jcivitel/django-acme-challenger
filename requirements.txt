@@ -24,7 +24,7 @@ parsedatetime==2.6
 prompt_toolkit==3.0.53
 pycparser==3.12
 pyOpenSSL==26.4.0
-pyRFC3339==2.1.1
+pyRFC3339==2.1.2
 python-dateutil==4.0.0
 python-digitalocean==1.17.0
 pytz==2026.6
