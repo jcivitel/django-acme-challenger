@@ -3,7 +3,7 @@ amqp==5.4.2
 asgiref==3.13.0
 billiard==4.3.2
 celery==5.7.0
-certbot==5.11.0
+certbot==5.12.1
 certifi==2026.11.20
 cffi==2.1.1
 charset-normalizer==3.5.3
