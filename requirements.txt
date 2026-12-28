@@ -20,7 +20,7 @@ Django==6.1.4
 idna==3.22
 jsonpickle==4.1.4
 kombu==5.7.0
-parsedatetime==2.6
+parsedatetime==2.7
 prompt_toolkit==3.0.53
 pycparser==3.12
 pyOpenSSL==26.5.1
